@@ -17,15 +17,35 @@
 
 ## چطور نصب کنم؟
 
-**۱. [روی این لینک بزنید تا فایل ZIP نوا دانلود شود.](https://github.com/azimigram/Nava/archive/refs/heads/main.zip)** فایل را در پوشهٔ Downloads پیدا کنید. برای نصب اولیه اینترنت لازم است.
+> **پیش از نصب**
+>
+> نوا هنگام نصب، ابزارهای موردنیازش را از منابع معتبر دانلود و روی کامپیوتر شما نصب می‌کند. این کار بسته به سرعت اینترنت ممکن است چند دقیقه طول بکشد. **تا وقتی راهنمای فارسی نوا باز نشده، پنجرهٔ نصب یا Terminal را نبندید.**
+
+<details>
+<summary>چه ابزارهایی نصب می‌شوند و از کجا؟</summary>
+
+در ویندوز، نوا پایتون را از [وب‌سایت پایتون](https://www.python.org/)، [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases) و [Deno](https://github.com/denoland/deno/releases) را از صفحهٔ انتشار رسمی هر پروژه و FFmpeg را از [Gyan](https://www.gyan.dev/ffmpeg/builds/) دریافت می‌کند. در مک، نوا ابزارهایی را که هنوز در [Homebrew](https://brew.sh/) نصب نشده‌اند، از طریق آن نصب می‌کند.
+
+</details>
+
+**۱. [روی این لینک بزنید تا فایل ZIP نوا دانلود شود.](https://github.com/azimigram/Nava/archive/refs/heads/main.zip)** فایل را در پوشهٔ Downloads پیدا کنید.
 
 **۲. فقط مراحل مربوط به کامپیوتر خودتان را انجام دهید.**
 
+برای دیدن آموزش نصب در اندازهٔ کامل، روی تصویر مک یا ویندوز بزنید.
+
+<table>
+  <tr>
+    <th width="50%"><a href="docs/install-mac-chrome.gif">مک و کروم</a></th>
+    <th width="50%"><a href="docs/install-windows-chrome.gif">ویندوز و کروم</a></th>
+  </tr>
+  <tr>
+    <td><a href="docs/install-mac-chrome.gif"><img src="docs/install-mac-chrome.gif" alt="نصب نوا در مک با Terminal و انتخاب پوشهٔ افزونه در کروم با Command + Shift + G"></a></td>
+    <td><a href="docs/install-windows-chrome.gif"><img src="docs/install-windows-chrome.gif" alt="نصب نوا در ویندوز، روشن کردن Developer mode و انتخاب پوشه با Load unpacked در کروم"></a></td>
+  </tr>
+</table>
+
 ### ویندوز ۱۰ و ۱۱، نسخهٔ ۶۴ بیتی x64
-
-**آموزش تصویری نصب نوا در کروم** · [باز کردن گیف در اندازهٔ کامل](docs/install-windows-chrome.gif)
-
-![مراحل نصب نوا در ویندوز، روشن کردن Developer mode در کروم، انتخاب Load unpacked و بارگذاری پوشهٔ نصب‌شده](docs/install-windows-chrome.gif)
 
 1. روی فایل ZIP کلیک راست کنید و **Extract All** را بزنید. بعد پوشهٔ بازشده را باز کنید.
 2. روی فایل **`install-windows.bat`** دو بار کلیک کنید. ممکن است نامش را به شکل **install-windows** ببینید.
@@ -37,7 +57,7 @@
 1. روی فایل ZIP دو بار کلیک کنید تا پوشهٔ نوا باز شود. اگر [Homebrew](https://brew.sh/) ندارید، ابتدا آن را طبق [راهنمای مک](docs/INSTALL.md#mac) نصب کنید.
 2. کلیدهای **⌘ + Space** را بزنید، بنویسید `Terminal` و Enter بزنید.
 3. بنویسید `bash` و یک فاصله بگذارید. فایل **`install-mac.command`** را از پوشهٔ نوا بکشید و داخل پنجرهٔ Terminal رها کنید.
-4. Enter بزنید و صبر کنید تا راهنمای فارسی باز شود.
+4. کلید **Return** را بزنید. وقتی راهنمای فارسی باز شد، روی **کپی مسیر** بزنید و راهنما را باز نگه دارید.
 
 ## چطور افزونه را فعال کنم؟
 
@@ -54,9 +74,9 @@
 | سیستم | پوشهٔ نصب‌شده | چطور انتخابش کنم؟ |
 | --- | --- | --- |
 | ویندوز | `%LOCALAPPDATA%\NavaPython\extension` | روی نوار بالای پنجرهٔ انتخاب پوشه کلیک کنید، **Ctrl + V** و سپس **Enter** را بزنید. |
-| مک | `~/Library/Application Support/NavaPython/extension` | کلیدهای **⌘ + Shift + G** را بزنید، مسیر را بچسبانید و Enter بزنید. |
+| مک | `~/Library/Application Support/NavaPython/extension` | کلیدهای **⌘ + Shift + G** را بزنید، با **⌘ + V** مسیر را بچسبانید و **Return** بزنید. |
 
-4. وقتی پوشهٔ **extension** باز شد، روی **Select Folder** یا **Open** بزنید.
+4. وقتی پوشهٔ **extension** باز شد، در ویندوز روی **Select Folder** و در مک روی **Select** یا **Open** بزنید.
 5. برای دسترسی سریع، روی آیکون پازل کنار نوار نشانی بزنید و نوا را سنجاق کنید.
 
 برای استفاده در هر دو مرورگر، فقط مراحل فعال‌سازی را در مرورگر دوم تکرار کنید.
