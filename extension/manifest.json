@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "نوا | دانلود از یوتیوب",
+  "description": "افزونهٔ رایگان فارسی برای دانلود ویدئو و صدا از یوتیوب با فرمت MP4 و MP3 در کروم و اج روی ویندوز و مک.",
+  "version": "1.3.0",
+  "author": "Aban Azimi",
+  "minimum_chrome_version": "110",
+  "permissions": ["activeTab", "storage", "nativeMessaging"],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtxUcjRZoveDWJKVTFKaaThebjzT8wkLMC3Tipvpn3yuaEHgW72j57+KClhHSvZnTywYFwBvFO41RhzMNvXLUhNEAJCGyEXYm1LjagYF4FWI2/RRB6Uhd7QWeGHtCXnDVgrHL+9zlbdXknqIbXsBMDBUs0WlFF6DNVzysf0qnHXeyQ08Ja+Piq3roGoW8E5tteMs79vtuMrTfRvWjd4gB1JNEK8FBrxTCHaANBgfVXqUbV/fxZEpU+p9z2g2PcWU6j0r/zKwbsl7zpuD8sYXvgkZJVL6JFC8G5s6YgrH+mmPWFvPwCYEaHLEZVILBmNzFcG2zsrkqbk05SFtTvhuLNwIDAQAB",
+  "background": {"service_worker":"worker.js"},
+  "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+  "action": {"default_title":"دانلود با نوا","default_popup":"popup.html","default_icon":{"16":"16.png","32":"32.png","48":"48.png","128":"128.png"}}
+}

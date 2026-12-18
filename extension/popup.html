@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نوا</title>
+<link rel="stylesheet" href="popup.css">
+<script defer src="youtube.js"></script>
+<script defer src="popup.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="folder" viewBox="0 0 24 24"><path d="M3 18V6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M3 10h18"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="wave" viewBox="0 0 28 28"><path d="M2 12v4M6 9v10M10 4v20M14 10v8M18 6v16M22 9v10M26 12v4"/></symbol>
+  <symbol id="film" viewBox="0 0 28 28"><rect x="2" y="5" width="24" height="18" rx="4"/><path d="m12 10 6 4-6 4z" fill="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></symbol>
+</svg>
+<header>
+  <img alt="" width="36" height="36" src="48.png">
+  <h1>نوا</h1>
+  <button id="files" class="plain"><svg><use href="#folder"/></svg>دانلودها</button>
+</header>
+<main>
+  <div id="source" hidden>
+    <div id="thumb"><svg><use href="#film"/></svg><img id="photo" referrerpolicy="no-referrer" alt="" hidden></div>
+    <div class="meta">
+      <strong dir="auto" id="title"></strong>
+      <button class="plain" id="edit">تغییر لینک</button>
+      <small id="selection" dir="ltr" hidden></small>
+    </div>
+  </div>
+  <form id="picker">
+    <div id="entry">
+      <label for="linkInput">لینک ویدیوی یوتیوب</label>
+      <div class="input"><svg><use href="#link"/></svg><input type="text" id="linkInput" dir="ltr" placeholder="https://youtu.be/…" autocomplete="off" spellcheck="false"></div>
+      <small id="hint">لینک را وارد کنید یا افزونه را روی صفحهٔ ویدیو باز کنید.</small>
+    </div>
+    <fieldset>
+      <legend>فرمت فایل</legend>
+      <div class="choices">
+        <label><input type="radio" name="format" value="mp4" checked><span class="option"><svg><use href="#film"/></svg><span><b>MP4</b><small>ویدیو با صدا</small></span></span></label>
+        <label><input type="radio" name="format" value="mp3"><span class="option"><svg><use href="#wave"/></svg><span><b>MP3</b><small>فقط صدا</small></span></span></label>
+      </div>
+    </fieldset>
+    <div class="quality"><label id="qualityLabel" for="quality">کیفیت ویدیو</label>
+      <div class="select"><select dir="ltr" id="quality"></select></div>
+    </div>
+    <button id="start" class="primary" disabled><svg><use href="#down"/></svg><span>دانلود</span></button>
+  </form>
+  <section id="status" hidden aria-live="polite">
+    <div class="row"><strong id="message"></strong><b id="percent" dir="ltr"></b></div>
+    <progress id="bar" max="100"></progress>
+    <p id="detail"></p>
+    <button class="primary" id="another">دانلود جدید</button>
+    <button id="cancel" class="secondary">لغو دانلود</button>
+  </section>
+  <p id="alert" role="alert" hidden></p>
+</main>
+<section id="destination" aria-label="محل دانلود">
+  <div class="dest-head">
+    <strong>محل دانلود</strong>
+    <button class="plain" id="choose">تغییر پوشه</button>
+    <button class="plain" id="reset" hidden>پیش‌فرض</button>
+  </div>
+  <div id="path" dir="ltr" aria-live="polite">…</div>
+</section>
+<footer>توسعه داده شده توسط: <a target="_blank" rel="noopener noreferrer" dir="ltr" href="https://t.me/abanazimi" aria-label="Aban Azimi در تلگرام">Aban Azimi<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 3.5 2.7 10.7c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 10.5-6.6c.5-.3.9-.1.5.3l-8.5 7.8-.3 4.6c.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.5c1 .6 1.7.3 1.9-.9L22.3 5c.3-1.4-.5-2-1.5-1.5Z"/></svg></a></footer>
+</body>
+</html>

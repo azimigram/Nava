@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فعال‌سازی نوا در کروم و اج</title>
+<style>
+@font-face{font-family:Vazir;src:url(extension/Vazirmatn.woff2) format("woff2");font-weight:100 900}
+*{box-sizing:border-box}
+body{max-width:690px;margin:auto;padding:4vh 24px 20px;color:#192749;font:16px/1.9 Vazir,Tahoma,sans-serif}
+header,footer{display:flex;align-items:center;gap:12px}
+h1{font-size:26px;line-height:1.6;margin:0}
+h2{font-size:18px;margin:16px 0 4px}
+p{margin:4px 0 10px}
+a{color:#2642c5}
+ol{padding:0;list-style:none;counter-reset:step}
+li{position:relative;padding:6px 44px 12px 0;counter-increment:step}
+li:before{content:counter(step,persian);position:absolute;right:0;border-radius:50%;width:30px;text-align:center;line-height:30px;background:#3351e8;color:white;font-weight:bold}
+bdi{font:600 15px 'Segoe UI',sans-serif;direction:ltr}
+button{display:flex;width:100%;align-items:center;gap:10px;margin-top:7px;justify-content:space-between;border:1px solid #dbe2fa;background:#f2f5fc;padding:8px 14px;cursor:pointer;border-radius:10px;color:#192749;text-align:left}
+button:hover{border-color:#3351e8}
+button span{font:600 14px Vazir,Tahoma,sans-serif;white-space:nowrap;color:#2944cf}
+code{font:15px/1.5 'Segoe UI',sans-serif;overflow-wrap:anywhere;direction:ltr;user-select:all}
+details{border-top:1px solid #dce2ef;padding:10px 0;font-size:14px}
+summary{cursor:pointer;font-weight:700}
+footer{justify-content:center;gap:5px;font-size:14px;color:#526481;padding:16px}
+</style>
+<header><img width="52" height="52" src="extension/128.png" alt=""><h1>فعال‌سازی نوا در کروم و اج</h1></header>
+<p>نصب نوا روی کامپیوتر تمام شد. حالا نوا را به مرورگر دلخواهتان اضافه کنید.</p>
+<ol>
+<li>روی نام مرورگرتان بزنید تا نشانی کپی شود. آن را در نوار بالای همان مرورگر بچسبانید و Enter بزنید.
+<button><span>کپی برای کروم</span><code>chrome://extensions/</code></button>
+<button><span>کپی برای اج</span><code>edge://extensions/</code></button></li>
+<li>گزینهٔ <bdi>Developer mode</bdi> یا «حالت برنامه‌نویس» را روشن کنید.</li>
+
+<li>مسیر زیر را کپی کنید و روی <bdi>Load unpacked</bdi> بزنید. <span id="instruction">در ویندوز مسیر را در نوار نشانی پنجرهٔ انتخاب پوشه وارد کنید. در مک کلیدهای <bdi>⌘ + Shift + G</bdi> را بزنید و مسیر را وارد کنید.</span> سپس Enter بزنید و پوشه را انتخاب کنید.
+<button><span>کپی مسیر</span><code id="path">extension</code></button></li>
+<li>روی آیکون پازل در مرورگر بزنید و نوا را انتخاب کنید. برای دسترسی سریع، نمایش آن در نوار ابزار را فعال کنید.</li>
+</ol>
+<details open><summary>دانلود و تغییر محل ذخیره</summary>
+<p>در صفحهٔ ویدیویی که مجاز به دانلود آن هستید روی نوا بزنید. برای تصویر و صدا MP4 و برای صدا MP3 را انتخاب کنید. برای تغییر مقصد روی «تغییر پوشه» بزنید و یک پوشه را انتخاب کنید. بسته شدن پنجرهٔ افزونه هنگام انتخاب پوشه طبیعی است. نوا را دوباره باز کنید و دانلود را شروع کنید.</p>
+<p>مسیر انتخابی برای دانلودهای بعدی حفظ می‌شود. گزینهٔ «پیش‌فرض» مسیر را به پوشهٔ Nava در Downloads برمی‌گرداند. فایل‌های قبلی جابه‌جا نمی‌شوند. دکمهٔ «دانلودها» پوشهٔ فعلی را باز می‌کند.</p></details>
+
+<details><summary>به‌روزرسانی یا حذف</summary>
+<p>اگر نسخهٔ قدیمی نوا را از پوشهٔ دیگری نصب کرده‌اید، آن را از صفحهٔ افزونه‌های مرورگر حذف کنید و مراحل بالا را انجام دهید. برای به‌روزرسانی همین نسخه، نصب را تکرار کنید و روی دکمهٔ بارگذاری مجدد نوا بزنید.</p>
+<p>برای حذف نوا، ابتدا افزونه را از مرورگرهایی که در آن‌ها فعالش کردید حذف کنید. در ویندوز <bdi>uninstall-windows.bat</bdi> و در مک <bdi>bash uninstall-mac.command</bdi> را از پوشهٔ پروژه اجرا کنید. دانلودهای قبلی باقی می‌مانند.</p></details>
+<details><summary>اتصال به یوتیوب</summary>
+<p>ویدیو باید عمومی و بدون نیاز به ورود باشد. خود سیستم باید به یوتیوب دسترسی داشته باشد. پخش زنده و محتوای محافظت‌شده پشتیبانی نمی‌شوند. افزونه از کوکی‌های حساب مرورگر استفاده نمی‌کند.</p></details>
+<footer>توسعه داده شده توسط: <a href="https://t.me/abanazimi" dir="ltr" target="_blank" rel="noopener noreferrer">Aban Azimi</a></footer>
+<script>
+
+if(location.protocol==="file:"){
+  const path=decodeURIComponent(new URL("extension",location.href).pathname);
+  const win=/^\/[A-Za-z]:\//.test(path);
+  document.getElementById("path").textContent=win?path.slice(1).replaceAll("/","\\"):path;
+  document.getElementById("instruction").textContent=win?"مسیر را در نوار نشانی پنجرهٔ انتخاب پوشه وارد کنید.":"کلیدهای ⌘ + Shift + G را بزنید و مسیر را وارد کنید.";
+}
+for(const button of document.querySelectorAll("button"))button.onclick=async()=>{
+  const label=button.querySelector("span"),el=button.querySelector("code"),original=label.textContent;
+  try{await navigator.clipboard.writeText(el.textContent);label.textContent="کپی شد";}
+  catch{const r=document.createRange();r.selectNodeContents(el);getSelection().removeAllRanges();getSelection().addRange(r);label.textContent=navigator.platform.includes("Mac")?"⌘ + C":"Ctrl + C";}
+  setTimeout(()=>label.textContent=original,1800);
+};
+</script>
+</html>
